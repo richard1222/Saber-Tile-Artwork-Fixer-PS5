@@ -1,0 +1,9 @@
+# Saber Tile Artwork Fixer
+
+Check and fix PS5 tile artwork sizes from a web page on your console.
+
+Status: PPSA99360, web UI port 8731. Installed and registered 2026-12-29; launch test is Richard's.
+
+Author: Richard (Saber). Contributor: Saber (Muse).
+No game files included. Source is in src/. README.md is the main doc.
+Discord: https://discord.gg/kxjXMva2NG
